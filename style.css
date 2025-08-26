@@ -1,0 +1,107 @@
+body{
+    background-color: aliceblue;
+    color: aqua;
+    border: 2px solid #fff;
+    border-radius: 3px;
+    margin: 0 auto;
+}
+div.container{
+background-color: bisque;
+color: black;
+width: 1024px;
+margin: 0 auto;
+}
+header {
+background-color: bisque;
+color: black;
+min-height:50px ;
+display: flex;
+justify-content:space-around ;
+}
+h1{background-color: #82d365;
+border: 2px solid #25a61b;
+width: 30%;}
+h2{background-color: #25d045;
+border: 2px solid #39e05b;
+width: 70%;
+text-align: center;
+}
+
+
+
+div.menu{
+    background-color: rgb(43, 228, 77);
+    color: rgb(187, 130, 55);
+    min-height: 50px;
+    border: 3px solid#705858;
+    border-radius: 2px;
+    display: flex   ;
+    justify-content: center;
+    font-size: 30px;
+
+}
+div.main{
+background-color: #efd6d6;
+color: #c2a9a9;
+border: 3px solid#61cb62;
+border-radius: 2px;
+min-height: 300px;
+display: flex   ;
+justify-content: space-between;
+font-size: 30px;
+
+
+}
+.main .main-trai {
+background-color: #5dd552;
+color: #edebeb;
+border: 3px solid#eff6ef;
+border-radius: 2px;
+width:50% ;
+min-height: 150px;
+
+}
+.main .main-trai ul li:hover {
+  background-color: #db0b0b;
+}
+
+    
+
+.main .main-phai{
+    background-color: #61cb62;
+    color: antiquewhite;
+    border: 3px solid#e6e2e9;
+    border-radius: 2px;
+    width: 50%;
+    
+}
+footer{
+    background-color: #61cb62;
+    color: #d8b0b0;
+    border: 3px solid#d04d86;
+    border-radius: 2px;
+    min-height: 50px;
+    justify-content: space-between;
+    display: flex;
+    font-size: 20px;
+
+}
+.map{
+    background-color: #61cb62;
+    color: #b486d6;
+    border:3px solid#bfcec1;
+    border-radius: 2px;
+    width: 50%;
+}
+.hinh{
+    background-color: #61cb62;
+    color: #b486d6;
+    border:3px solid#bfcec1;
+    border-radius: 2px;
+    width: 50%;
+}
+.menu ul{
+    display: flex;
+    list-style: none;
+    gap: 250px;
+}
